@@ -1,1 +1,1 @@
-Welcome to the avatarify wiki!
+Welcome to the Avatarify wiki!
