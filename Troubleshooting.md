@@ -32,9 +32,9 @@ Make sure `CAMID` in `scripts/settings.sh` is correct. Use `v4l2-ctl --list-devi
 
 ## Mac
 
-**bash run_mac.sh: "Cannot open camera"**
+<!-- **bash run_mac.sh: "Cannot open camera"**
 
-Try to change `MAC_CAMID` in `scripts/settings.sh` (in `avatarify` folder) from 0 to 1, 2, ...
+Try to change `MAC_CAMID` in `scripts/settings.sh` (in `avatarify` folder) from 0 to 1, 2, ... -->
 
 ## Windows
 
