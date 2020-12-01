@@ -2,6 +2,9 @@ This article describes installation and running of the Avatarify Windows applica
 
 ## Installation
 
+1. Download [Avatarify Desktop.exe]().
+2. Double click on it and install. You can use default settings, but make sure the installation directory is empty.
+
 ## Running
 
 ### Choose camera
