@@ -11,7 +11,7 @@ This article describes installation and running of the Avatarify Windows applica
 
 ## Installation
 
-1. Download [Avatarify Desktop](https://openavatarify.s3.amazonaws.com/installer/Avatarify+Desktop.exe).
+1. Download [Avatarify Desktop](https://openavatarify.s3.amazonaws.com/installer/Avatarify+Desktop.exe) (1Gb).
 1. Double click on the installer. Windows Defender warning screen may pop up telling that the app comes from an unknown source. Click "More info", then "Run anyway".
 1. Follow the instructions of the setup Wizard. You may opt to the default settings.
 
