@@ -2,7 +2,7 @@ This article describes installation and running of the Avatarify Windows applica
 
 **Disclaimer**: This software is for informational purposes only. Use it only if you trust the developer.
 
-<img src=https://user-images.githubusercontent.com/4682236/101617302-871ba600-3a21-11eb-9411-a0c6a2d318c3.png width=700>
+<img src=https://openavatarify.s3.amazonaws.com/media/einstein_flexin.gif width=700>
 
 ## System requirements
 * Windows 10
