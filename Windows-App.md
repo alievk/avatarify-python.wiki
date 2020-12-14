@@ -1,7 +1,3 @@
-This article describes installation and running of the Avatarify Windows application.
-
-**Disclaimer**: This software is for informational purposes only. Use it only if you trust the developer.
-
 <img src=https://openavatarify.s3.amazonaws.com/media/einstein_flexin.gif width=700>
 
 ## System requirements
@@ -10,6 +6,8 @@ This article describes installation and running of the Avatarify Windows applica
 * Web camera
 
 ## Installation
+
+**Disclaimer**: This software is for informational purposes only. Use it only if you trust the developer.
 
 1. Download [Avatarify Desktop](https://openavatarify.s3.amazonaws.com/installer/Avatarify+Desktop.exe) (1Gb).
 1. Double click on the installer. Windows Defender warning screen may pop up telling that the app comes from an unknown source. Click "More info", then "Run anyway".
