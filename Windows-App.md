@@ -17,10 +17,10 @@
 
 1. The app starts automatically after the installation. If that didn't happen, press Windows button and start typing "Avatarify" and select "Avatarify Desktop". Windows Defender warning screen may pop up telling that the app comes from an unknown source. Click "More info", then "Run anyway".
 1. In the **Settings** section of the main window, choose your web camera in the drop-down menu.
-1. Position your head in the center of the frame and press on **Calibrate**.
+1. Position your head in the center of the frame and press C to calibrate.
 1. Left-click on any avatar and start driving.
 
-**Tip**: whenever your avatar screws, click **Calibrate** button to reset the initial pose. 
+**Tip**: whenever your avatar screws, press C (or click **Calibrate** button) to reset the initial pose. 
 
 To break into video conferencing with an avatar, set up the **Virtual camera**.
 
@@ -48,7 +48,7 @@ Avatar driving works better when your calibration pose matches the avatar's pose
 1. If an avatar is selected, left-click on it to switch to the web camera mode.
 1. Right-click on the avatar to make it appear as an overlay on your web camera image.
 1. Use **Overlay** slider in the **Settings** section to change opacity of the overlay.
-1. Match your pose and expression with the avatar and click **Calibrate**.
+1. Match your pose and expression with the avatar and press C to calibrate.
 1. Left-click on the avatar to drive it.
 
 <img src=https://user-images.githubusercontent.com/4682236/101615548-4fabfa00-3a1f-11eb-8258-c6d4dca85034.png width=400>
@@ -57,7 +57,7 @@ Avatar driving works better when your calibration pose matches the avatar's pose
 
 The app has a function to automatically track the position of your head. It's useful when your web camera is mounted sidewise and you not appear in the center of the frame.
 
-In the **Settings** section, switch **Smart crop** slider. The app will start tracking your head and move it to the center of the frame. When it's done, click on **Calibrate**.
+In the **Settings** section, switch **Smart crop** slider. The app will start tracking your head and move it to the center of the frame. When it's done, press C to calibrate.
 
 ## Controls
 
