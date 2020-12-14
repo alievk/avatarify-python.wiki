@@ -60,3 +60,10 @@ Avatar driving works better when your calibration pose matches the avatar's pose
 The app has a function to automatically track the position of your head. It's useful when your web camera is mounted sidewise and you not appear in the center of the frame.
 
 In the **Settings** section, switch **Smart crop** slider. The app will start tracking your head and move it to the center of the frame. When it's done, click on **Calibrate**.
+
+## Controls
+
+Key | Action
+--- | ---
+C | Calibrate. 
+⬅️ ➡️| Switch to previous / next avatar.
