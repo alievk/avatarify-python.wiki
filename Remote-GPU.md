@@ -46,7 +46,7 @@ git clone https://github.com/alievk/avatarify.git
 ```
 3. Build the Dockerfile:
 ```bash
-docker build -t avatarify
+docker build -t avatarify .
 ```
 
 ### Run server
