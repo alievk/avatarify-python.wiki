@@ -65,3 +65,4 @@ Key | Action
 --- | ---
 C | Calibrate. 
 ⬅️ ➡️| Switch to previous / next avatar.
+F | Fullscreen mode
